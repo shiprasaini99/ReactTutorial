@@ -1,0 +1,65 @@
+[
+  {
+    "name": "IIt Delhi",
+    "city": "Delhi",
+    "student": [
+      {
+        "name": "Shipra",
+        "age": "24",
+        "branch": "CSE"
+      },
+      {
+        "name": "Tarang",
+        "age": "20",
+        "branch": "CSE"
+      },
+      {
+        "name": "Akshat",
+        "age": "25",
+        "branch": "CSE"
+      }
+    ]
+  },
+  {
+    "name": "IIt Mumbai",
+    "city": "Mumbai",
+    "student": [
+      {
+        "name": "Shipra",
+        "age": "24",
+        "branch": "CSE"
+      },
+      {
+        "name": "Tarang",
+        "age": "20",
+        "branch": "CSE"
+      },
+      {
+        "name": "Akshat",
+        "age": "25",
+        "branch": "CSE"
+      }
+    ]
+  },
+  {
+    "name": "IIt Roorkee",
+    "city": "Roorkee",
+    "student": [
+      {
+        "name": "Shipra",
+        "age": "24",
+        "branch": "CSE"
+      },
+      {
+        "name": "Tarang",
+        "age": "20",
+        "branch": "CSE"
+      },
+      {
+        "name": "Akshat",
+        "age": "25",
+        "branch": "CSE"
+      }
+    ]
+  }
+]
